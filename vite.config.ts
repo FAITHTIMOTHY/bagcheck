@@ -52,4 +52,6 @@ function apiDevServer(mode: string): Plugin {
 
 export default defineConfig(({ mode }) => ({
   plugins: [react(), apiDevServer(mode)],
+  // Matches APP_URL's default, so alert links point at the running dev server.
+  server: { port: 5199 },
 }));
