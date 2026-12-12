@@ -103,7 +103,7 @@ scripts/   Local alert worker and Telegram webhook setup
 
 ## Built during the hackathon
 
-All of BagCheck was built for this hackathon, from 1 December. My first direction was a Jupiter Perps risk terminal. I dropped the perps and prediction-market parts and refocused the project on CoinGecko and Solana, building:
+All of BagCheck was built during the hackathon (1–15 December 2026):
 
 - the wallet risk dashboard: CoinGecko pricing for every token, Token-2022 support, exact balances, the 500-token cap for very large wallets, and the security and pool lookups;
 - the risk rules, including the live liquidity-drain rule;
