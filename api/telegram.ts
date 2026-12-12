@@ -1,5 +1,5 @@
-import { redisConfig } from "../server/redis";
-import { handleTelegramUpdate } from "../server/telegram";
+import { redisConfig } from "../server/redis.js";
+import { handleTelegramUpdate } from "../server/telegram.js";
 
 export const config = { runtime: "edge" };
 

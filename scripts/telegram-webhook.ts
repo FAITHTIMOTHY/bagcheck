@@ -3,7 +3,7 @@
 //   npm run telegram:webhook             -> uses APP_URL and TELEGRAM_WEBHOOK_SECRET
 //   npm run telegram:webhook -- --delete -> back to long polling for `npm run worker`
 
-import { telegram } from "../server/telegram";
+import { telegram } from "../server/telegram.js";
 
 const { TELEGRAM_BOT_TOKEN: token, APP_URL: appUrl, TELEGRAM_WEBHOOK_SECRET: secret } = process.env;
 if (!token) throw new Error("TELEGRAM_BOT_TOKEN is not set.");

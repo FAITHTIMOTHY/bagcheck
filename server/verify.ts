@@ -1,7 +1,7 @@
 import bs58 from "bs58";
 import { ed25519 } from "@noble/curves/ed25519.js";
 
-import { alertLinkMessage } from "../shared/alertLink";
+import { alertLinkMessage } from "../shared/alertLink.js";
 
 const MAX_AGE_MS = 5 * 60_000;
 

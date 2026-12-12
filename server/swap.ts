@@ -1,7 +1,7 @@
 // Sell-to-USDC through Jupiter's Ultra API. Jupiter finds the route, builds the
 // transaction, and lands it after the user's wallet signs. BagCheck never holds keys.
 
-import { USDC_MINT } from "../shared/balances";
+import { USDC_MINT } from "../shared/balances.js";
 
 const ADDRESS_PATTERN = /^[1-9A-HJ-NP-Za-km-z]{32,44}$/;
 const LITE_ROOT = "https://lite-api.jup.ag/ultra/v1";

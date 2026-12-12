@@ -1,9 +1,9 @@
-import { coingeckoAddress, readWalletTokens, type TokenHolding } from "../shared/balances";
-import { assessToken, liquidityDrainFlag, type LiquiditySample, type RiskFlag } from "../shared/risk";
-import type { TokenMarket, TokenSecurity } from "../shared/types";
-import { loadMarket, loadSecurity } from "./coingecko";
-import { parseJson, pipeline, redis, redisConfig } from "./redis";
-import { callSolanaRpc } from "./rpc";
+import { coingeckoAddress, readWalletTokens, type TokenHolding } from "../shared/balances.js";
+import { assessToken, liquidityDrainFlag, type LiquiditySample, type RiskFlag } from "../shared/risk.js";
+import type { TokenMarket, TokenSecurity } from "../shared/types.js";
+import { loadMarket, loadSecurity } from "./coingecko.js";
+import { parseJson, pipeline, redis, redisConfig } from "./redis.js";
+import { callSolanaRpc } from "./rpc.js";
 import {
   appUrl,
   botUsername,
@@ -16,8 +16,8 @@ import {
   SUBS_SET,
   type Env,
   type Subscription,
-} from "./telegram";
-import { verifyAlertLinkSignature } from "./verify";
+} from "./telegram.js";
+import { verifyAlertLinkSignature } from "./verify.js";
 
 const LINK_CODE_TTL_S = 15 * 60;
 const SECURITY_CACHE_TTL_S = 60 * 60;

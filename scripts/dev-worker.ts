@@ -4,9 +4,9 @@
 //
 //   npm run worker
 
-import { runAlertCheck } from "../server/alerts";
-import { redisConfig } from "../server/redis";
-import { handleTelegramUpdate, telegram } from "../server/telegram";
+import { runAlertCheck } from "../server/alerts.js";
+import { redisConfig } from "../server/redis.js";
+import { handleTelegramUpdate, telegram } from "../server/telegram.js";
 
 const env = process.env;
 const token = env.TELEGRAM_BOT_TOKEN;

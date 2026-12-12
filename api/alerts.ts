@@ -1,4 +1,4 @@
-import { handleAlertsRequest } from "../server/alerts";
+import { handleAlertsRequest } from "../server/alerts.js";
 
 export const config = { runtime: "edge" };
 

@@ -1,4 +1,4 @@
-import { handleSwapRequest } from "../server/swap";
+import { handleSwapRequest } from "../server/swap.js";
 
 export const config = { runtime: "edge" };
 

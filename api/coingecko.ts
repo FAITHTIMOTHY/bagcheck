@@ -1,4 +1,4 @@
-import { handleCoinGeckoRequest } from "../server/coingecko";
+import { handleCoinGeckoRequest } from "../server/coingecko.js";
 
 export const config = { runtime: "edge" };
 

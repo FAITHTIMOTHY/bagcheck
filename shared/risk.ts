@@ -1,4 +1,4 @@
-import type { TokenMarket, TokenSecurity } from "./types";
+import type { TokenMarket, TokenSecurity } from "./types.js";
 
 // Transparent, rule-based risk checks. Every flag says what was measured, so a user
 // (or a judge) can see exactly why a token was marked. Shared by the UI and the alert worker.

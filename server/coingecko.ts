@@ -5,7 +5,7 @@ import type {
   SecurityResponse,
   TokenMarket,
   TokenSecurity,
-} from "../shared/types";
+} from "../shared/types.js";
 
 const API_ROOT = "https://pro-api.coingecko.com/api/v3";
 const ADDRESS_PATTERN = /^[1-9A-HJ-NP-Za-km-z]{32,44}$/;

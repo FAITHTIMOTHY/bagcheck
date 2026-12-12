@@ -1,6 +1,6 @@
 // Telegram Bot API helpers and command handling (/start <code>, /wallets, /stop, /help).
 
-import { parseJson, pipeline, redis, type RedisConfig } from "./redis";
+import { parseJson, pipeline, redis, type RedisConfig } from "./redis.js";
 
 export type Env = Record<string, string | undefined>;
 

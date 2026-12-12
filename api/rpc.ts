@@ -1,4 +1,4 @@
-import { handleRpcRequest } from "../server/rpc";
+import { handleRpcRequest } from "../server/rpc.js";
 
 export const config = { runtime: "edge" };
 

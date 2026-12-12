@@ -1,4 +1,4 @@
-import { handleCronRequest } from "../server/alerts";
+import { handleCronRequest } from "../server/alerts.js";
 
 // Node runtime: the check can take longer than an edge function's response window.
 export const config = { maxDuration: 60 };
