@@ -17,4 +17,13 @@ if (process.argv.includes("--delete")) {
   const url = `${appUrl.replace(/\/$/, "")}/api/telegram`;
   await telegram(token, "setWebhook", { url, secret_token: secret, allowed_updates: ["message"], drop_pending_updates: true });
   console.log(`Webhook set to ${url}`);
+  // The bot's Menu button. Linking a wallet has no entry: it only works through the app's one-time link.
+  await telegram(token, "setMyCommands", {
+    commands: [
+      { command: "wallets", description: "See which wallets you're watching" },
+      { command: "stop", description: "Turn off alerts and remove your wallets" },
+      { command: "help", description: "How to link a wallet" },
+    ],
+  });
+  console.log("Command menu set: /wallets, /stop, /help");
 }
