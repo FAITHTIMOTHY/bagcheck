@@ -114,7 +114,7 @@ export async function handleTelegramUpdate(update: unknown, env: Env, redisCfg: 
       "BagCheck checks your tokens every minute with CoinGecko on-chain data and messages you when one turns high-risk: liquidity being pulled, a crash, a honeypot or freeze flag.",
       "",
       "You'll get a summary of anything already flagged within a minute.",
-      "/wallets · see what's watched   /stop · turn off alerts",
+      "Send /wallets to see what's watched, or /stop to turn alerts off.",
     ].join("\n"));
     return;
   }
@@ -141,6 +141,6 @@ export async function handleTelegramUpdate(update: unknown, env: Env, redisCfg: 
     "2. Sign in with your wallet",
     "3. Tap <b>Get Telegram alerts</b>",
     "",
-    "/wallets · watched wallets   /stop · turn off alerts",
+    "Send /wallets to see what's watched, or /stop to turn alerts off.",
   ].join("\n"));
 }

@@ -105,7 +105,7 @@ function alertMessage(alert: PendingAlert, site: string): { html: string; link: 
     `🚨 <b>${escapeHtml(alert.symbol)}</b> turned high-risk`,
     ...alert.flags.map((flag) => `• ${escapeHtml(flag.label)}`),
     "",
-    `Your balance: <b>${money(alert.valueUsd)}</b> · wallet <code>${short(alert.wallet)}</code>`,
+    `Your balance: <b>${money(alert.valueUsd)}</b> in wallet <code>${short(alert.wallet)}</code>`,
   ].join("\n");
   return { html, link };
 }
