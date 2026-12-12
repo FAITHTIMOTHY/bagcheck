@@ -236,7 +236,9 @@ a { color: var(--green); font-weight: 700; text-decoration: underline; text-deco
 .tg-from { color: var(--green); font-size: var(--fs-xs); font-weight: 700; }
 .tg-message strong { font-size: var(--fs-base); }
 .tg-buttons { margin-top: var(--s2); display: grid; grid-template-columns: 1fr 1fr; gap: var(--s2); }
-.tg-buttons span { padding: 8px 6px; border-radius: var(--r-sm); background: var(--page); text-align: center; color: var(--green); font-size: var(--fs-xs); font-weight: 700; }
+.tg-head { display: flex; align-items: center; justify-content: space-between; gap: var(--s2); }
+/* Drawn as outlines, not buttons: this is a picture of an alert, and nothing here is tappable. */
+.tg-buttons span { padding: 6px; border: 1.5px dashed var(--field); border-radius: var(--r-sm); text-align: center; color: var(--muted); font-size: var(--fs-xs); font-weight: 700; cursor: default; user-select: none; }
 .stage figcaption { max-width: 40ch; color: var(--muted); font-size: var(--fs-sm); text-align: center; }
 
 /* ---------- landing: steps ---------- */

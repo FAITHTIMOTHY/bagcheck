@@ -51,10 +51,10 @@ function PhonePreview() {
       </div>
       <span className="stage-sticker" aria-hidden="true"><Bell size={34} strokeWidth={2.4} /></span>
       <div className="tg-message" aria-label="Example Telegram alert">
-        <span className="tg-from">BagCheck alerts</span>
+        <span className="tg-head"><span className="tg-from">BagCheck alerts</span><span className="tag tag-white">Example</span></span>
         <strong>FROGZ turned high-risk</strong>
         <span>Liquidity fell 62% in 9 min ($41K to $15.6K). Your balance: $1,240.</span>
-        <span className="tg-buttons"><span>Open in BagCheck</span><span>Sell in Phantom</span></span>
+        <span className="tg-buttons" aria-label="The real alert has two buttons: Open in BagCheck and Sell in Phantom"><span aria-hidden="true">Open in BagCheck</span><span aria-hidden="true">Sell in Phantom</span></span>
       </div>
       <figcaption>Each flag names the number behind it, taken from CoinGecko on-chain data.</figcaption>
     </figure>
