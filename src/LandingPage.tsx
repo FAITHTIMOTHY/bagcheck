@@ -3,6 +3,7 @@ import { ArrowRight, Bell, ScanSearch, ShieldAlert, Wallet } from "lucide-react"
 import { isSolanaAddress } from "./address";
 import Brand from "./Brand";
 import BagScene from "./BagScene";
+import InstallApp from "./InstallApp";
 
 interface LandingPageProps {
   onScan: (address: string) => void;
@@ -178,6 +179,7 @@ export default function LandingPage({ onScan, onConnect, connecting, error, sign
       <footer className="footer">
         <Brand />
         <span>Market data from <a href="https://www.coingecko.com/en/api" target="_blank" rel="noreferrer">CoinGecko</a>. Balances from Solana mainnet. Swaps by Jupiter.</span>
+        <InstallApp />
       </footer>
     </div>
   );

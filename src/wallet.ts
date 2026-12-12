@@ -32,3 +32,14 @@ export async function silentlyConnectedAddress(): Promise<string> {
     return "";
   }
 }
+
+/** Phones have no wallet extension: wallets live in their own apps, with a built-in browser. */
+export function isMobileDevice(): boolean {
+  return /Android|iPhone|iPad|iPod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+}
+
+/** Reopens the current page inside Phantom's in-app browser, where signing works. */
+export function openInPhantom(): void {
+  const here = window.location.href;
+  window.location.href = `https://phantom.app/ul/browse/${encodeURIComponent(here)}?ref=${encodeURIComponent(window.location.origin)}`;
+}

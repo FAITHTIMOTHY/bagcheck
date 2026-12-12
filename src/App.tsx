@@ -14,7 +14,8 @@ import {
   signOutWalletProfile,
   type WalletProfile,
 } from "./profile";
-import { getWalletProvider, silentlyConnectedAddress } from "./wallet";
+import { getWalletProvider, isMobileDevice, openInPhantom, silentlyConnectedAddress } from "./wallet";
+import InstallApp from "./InstallApp";
 
 function walletFromUrl(): string {
   const wallet = new URLSearchParams(window.location.search).get("wallet") ?? "";
@@ -66,7 +67,13 @@ export default function App() {
 
   const connectAddress = async () => {
     const provider = getWalletProvider();
-    if (!provider) throw new Error("No Solana wallet found. Install Phantom or Solflare, or open this page in your wallet's browser.");
+    if (!provider) {
+      if (isMobileDevice()) {
+        openInPhantom();
+        throw new Error("Opening this page in Phantom. Sign in there to get alerts and sell.");
+      }
+      throw new Error("No Solana wallet found. Install Phantom or Solflare, or open this page in your wallet's browser.");
+    }
     const result = await provider.connect();
     setConnectedAddress(result.publicKey.toBase58());
     return { provider, address: result.publicKey.toBase58() };
@@ -196,6 +203,7 @@ export default function App() {
       <footer className="footer">
         <span>Market data from <a href="https://www.coingecko.com/en/api" target="_blank" rel="noreferrer">CoinGecko</a>. Swaps by Jupiter.</span>
         <button className="link-button" onClick={() => navigate("")}>Scan another wallet</button>
+        <InstallApp />
       </footer>
     </div>
   );

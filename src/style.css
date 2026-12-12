@@ -264,6 +264,11 @@ a { color: var(--green); font-weight: 700; text-decoration: underline; text-deco
   background: var(--page); color: var(--muted); font-size: var(--fs-sm);
 }
 .app .footer { background: var(--white); }
+.install-button {
+  min-height: 44px; padding: 0 var(--s4); display: inline-flex; align-items: center; gap: var(--s2);
+  border: 0; border-radius: var(--pill); background: var(--green); color: var(--white); font-size: var(--fs-sm); font-weight: 700;
+}
+.install-hint { flex-basis: 100%; color: var(--ink); font-size: var(--fs-sm); }
 
 /* ---------- dashboard ---------- */
 .dashboard { width: min(760px, calc(100% - 24px)); margin: 0 auto; padding: var(--s5) 0 var(--s7); display: grid; gap: var(--s4); }
