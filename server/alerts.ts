@@ -97,6 +97,7 @@ async function mapLimit<T, R>(items: T[], limit: number, task: (item: T) => Prom
 }
 
 const money = (value: number) => new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", maximumFractionDigits: value < 100 ? 2 : 0 }).format(value);
+const ATTRIBUTION = `<i>Data from <a href="https://www.coingecko.com/en/api">CoinGecko</a></i>`;
 const short = (value: string) => `${value.slice(0, 4)}…${value.slice(-4)}`;
 
 function alertMessage(alert: PendingAlert, site: string): { html: string; link: string } {
@@ -106,6 +107,8 @@ function alertMessage(alert: PendingAlert, site: string): { html: string; link: 
     ...alert.flags.map((flag) => `• ${escapeHtml(flag.label)}`),
     "",
     `Your balance: <b>${money(alert.valueUsd)}</b> in wallet <code>${short(alert.wallet)}</code>`,
+    "",
+    ATTRIBUTION,
   ].join("\n");
   return { html, link };
 }
@@ -119,6 +122,8 @@ function baselineMessage(alerts: PendingAlert[], site: string): string {
     ...lines,
     "",
     `From now on you'll only hear about new risks. Details: ${escapeHtml(site)}/?wallet=${alerts[0].wallet}`,
+    "",
+    ATTRIBUTION,
   ].join("\n");
 }
 
