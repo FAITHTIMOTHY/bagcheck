@@ -2,7 +2,7 @@
 
 **Know which of your Solana tokens can hurt you.** Paste any Solana wallet. BagCheck prices every token in it with CoinGecko on-chain data and flags the risky ones: thin or draining liquidity, dead trading, concentrated holders, and issuers that can still mint or freeze. Link the wallet to Telegram and BagCheck rechecks it every minute, messaging you when a token turns high-risk. From that message you can sell to USDC in a couple of taps.
 
-**Live app:** https://bagcheck1.vercel.app
+**Live app:** https://usebagcheck.vercel.app
 
 **Telegram bot:** [@bagcheckalertbot](https://t.me/bagcheckalertbot)
 
